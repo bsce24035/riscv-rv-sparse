@@ -1,0 +1,27 @@
+# Compiled binary
+run
+run.exe
+a.out
+
+# Object files
+*.o
+*.obj
+
+# Debug / profiling output
+*.dSYM/
+gmon.out
+callgrind.out.*
+perf.data
+
+# Editor / IDE artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS metadata
+.DS_Store
+
+# Windows metadata
+Thumbs.db
